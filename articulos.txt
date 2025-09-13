@@ -1,0 +1,15 @@
+001,Alergilab,2.5Mg/5MI,24.0,Alergilab,Frasco de 60MI,19,ALERGIAS
+002,Alergis,,20.0,Alergis,Tubo 20g,16,ALERGIAS
+003,Alerliv,5Mg Tableta,54.6,Alerliv,Caja 30UN,9,ALERGIAS
+004,Allegra,120 Mg,44.2,Allegra,Caja 10UN,12,ALERGIAS
+005,Alcanfor Refinado,Tabletas,5.3,Alcanfor,Caja 16UN,24,ANALGESICOS
+006,Alicam Forte 500,Tabletas,4.0,Alicam,Blister 10UN,25,ANALGESICOS
+007,Amigdazol ,B 0.15% solucion ,22.9,,Frasco 20ML,16,ANALGESICOS
+008,Apronax,275Mg ,10.9,,Tabletas,15,ANALGESICOS
+009,Comtrex,antigripal,3.8,28,sobre 1UN,28,RESFRIO
+010,Comtrex,antigripal noche,3.8,Comprex,Sobre 1UN,30,RESFRIO
+011,AB Broncol,NR 120 Mg Ampolla,18.2,AB Broncol,Unidad 1 UN,13,RESFRIO
+012,AB Broncol,NF 300Mg Suspension Inyectable,24.4,AB Broncol,Caja 1UN,14,RESFRIO
+013,Apronax,275Mg Tabletas,10.9,Apronax,Caja 8 UN,19,DOLOR MUSCULAR
+014,Arcoxia,120Mg Tableta,84.0,Arcoxia,Caja 7 UN,6,DOLOR MUSCULAR
+015,Arcoxia,90Mg Tabletas,133.2,Arcoxia,Caja 14 UN,4,DOLOR MUSCULAR
